@@ -87,6 +87,11 @@ As **supervisor / thesis advisor** (επιβλέπων). AUEB dissertations are 
 **AUEB — M.Sc. in Marketing Analytics**
 * Anagnostopoulos, V. (2026). *Πρόβλεψη και Ερμηνεία του Instagram Engagement Αλκοολούχων Brands μέσω Μηχανικής Μάθησης* — Prediction and interpretation of the Instagram engagement of alcoholic-beverage brands via machine learning.
 * Karkasina, M. A. (2026). *Αξιολόγηση Απόδοσης Ψηφιακών Καναλιών: Από τα Ευρετικά Μοντέλα στη Στατιστική Παλινδρόμηση για την Κατανομή του Διαφημιστικού Προϋπολογισμού* — Evaluating digital-channel performance: from heuristic models to statistical regression for advertising-budget allocation.
+* Kiourtzidis, K. (2026). *Τεχνητή Νοημοσύνη και Σύγχρονο Μάρκετινγκ: Εμπειρικός Μετασχηματισμός Ρόλων και Δεξιοτήτων μέσω Αγγελιών Εργασίας* (artificial intelligence and modern marketing, an empirical study of changing roles and skills in job advertisements).
+
+**AUEB, M.Sc. in Digital Transformation**
+* Bounti, A.-J. (2026). *A Structured Methodology for AI Business Process Automation in SMEs*.
+* Diakogiannaki, M. (2026). *How GenAI Will Support the Transition from Personalization to HyperPersonalization at Scale*.
 
 **AUEB — M.Sc., Dept. of Management Science & Technology**
 * Georgiou, S. (2021). *Topic modeling on Airbnb reviews during the pandemic*.
@@ -111,6 +116,8 @@ As **supervisor / thesis advisor** (επιβλέπων). AUEB dissertations are 
 
 **Ionian University — B.Sc. in Informatics (undergraduate theses)**
 * Tatsi, A. (2026). *UniBot: An Agent and RAG-Based Framework for Greek University Curriculum Guidance with Multi-Judge Evaluation*.
+* Klimentidis, A. (2026). *Cross-Sectional Return Prediction of Greek Equities with Machine Learning*.
+* Marzie, M.-M. (2026). *Developing a Mobile-Assisted Language Learning Application Utilizing Short-Form Video Reels and Hypercasual Games*.
 
 ---
 ![](https://komarev.com/ghpvc/?username=nkorf)
