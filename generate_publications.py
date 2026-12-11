@@ -22,7 +22,6 @@ TRIAL_INFO = {
     '05372081': ('SNF-CLIMEDIN: Digital support and intervention in patients with advanced NSCLC', 'Lung Cancer', 'Non-interventional'),
     '03311750': ('A-REPEAT: Anti-EGFR re-challenge with chemotherapy in RAS wild-type advanced colorectal cancer', 'Colorectal Cancer', 'Phase II'),
     '02512458': ('CabaBone: Cabazitaxel in patients with castration-resistant prostate cancer and osseous metastases', 'Prostate Cancer', 'Phase II'),
-    '04829890': ('Dose-dense sequential adjuvant chemotherapy in patients with resected high-risk breast cancer', 'Breast Cancer', 'Phase III'),
     '03745430': ('RACING: Ramucirumab combined with nab-paclitaxel and gemcitabine as first-line chemotherapy in advanced pancreatic adenocarcinoma', 'Pancreatic Cancer', 'Phase I/II'),
     '04983628': ('TR9/21 (ProProstate): Molecular profiling in prostate cancer', 'Prostate Cancer', 'Translational'),
     '05758948': ('Germline and somatic pathogenic variants in patients with de novo metastatic breast cancer', 'Breast Cancer', 'Translational'),
