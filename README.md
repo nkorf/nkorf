@@ -77,6 +77,10 @@ ClinicalTrials.gov Identifier: **[NCT07521397](https://clinicaltrials.gov/study/
 
 * Lakis, S., Tsolaki, E., Korfiatis, N., Goussia, A., Kourea, H., Batistatou, A., Bobos, M., Papadopoulou, K., Charchanti, A., Bai, M., Tzaida, O., Petraki, K., Arapantoni, P., Koletsa, T., Pectasides, D., Koutras, A., Kalapanida, D., Dimitrakopoulos, F., Aravantinou-Fatorou, E., Spathas, N., Psyrri, A., Gogas, H., Zagouri, F., & Fountzilas, G. (2026). Clinico-pathological and genomic features of HER2-low early Breast Cancer (eBC). Results of retrospective analysis of seven adjuvant trials by the Hellenic Cooperative Oncology Group (HeCOG). _Clinical Cancer Research_, 32(4_Supplement), PS4-01-20. [DOI](https://doi.org/10.1158/1557-3265.SABCS25-PS4-01-20)
 
+* Dimitrakopoulos, G., Vrahatis, A., Choleva, V., Korfiatis, N., Karyotis, V., & Kourouthanassis, P. (2025). AutoGluon and TabPFN for Supply Chain Optimization. _2025 IEEE International Conference on Big Data (BigData)_, Macau, China.
+
+* Dimitrakopoulos, G., Vrahatis, A., Panagiotopoulos, A., Korfiatis, N., Karyotis, V., & Kourouthanassis, P. (2025). Decision Support and Predictive Intelligence in Humanitarian Logistics: An Updated Overview. _2025 IEEE International Conference on Big Data (BigData)_, Macau, China.
+
 * Dousios, D., Korfiatis, N., & Spanaki, K. (2025). The Persuasive Impact of Text and Audio Features on Technology Crowdfunding Campaigns. _IEEE Transactions on Engineering Management_, 72, 2049-2064. [DOI](https://doi.org/10.1109/TEM.2025.3549597)
 
 * Kleitsikas, C., Korfiatis, N., Leonardos, S., & Ventre, C. (2025). Bitcoin's Edge: Embedded Sentiment in Blockchain Transactional Data. _IEEE International Conference on Blockchain and Cryptocurrency 2025_, 1-5. [DOI](https://doi.org/10.1109/ICBC64466.2025.11114477)
