@@ -6,6 +6,34 @@ _Note: CABS denotes classification ranked according to the Chartered Association
 
 ---
 
+## Working Papers and Papers under Review
+
+**[12]** Detecting an indirect translation: a computational study of Solomos's Hymn to Liberty in English (1825) (with S. Alexaki). *Under review*.
+
+**[11]** Mileage, battery use and residual value of used electric vehicles (with K. Chalvatzis, A. Korfiatis and M. Argyropoulou). *Under review*.
+
+**[10]** Elite marriage and office after the loss of privilege: Evidence from the Ionian Islands (with S. Bozikis). *Under review*.
+
+**[9]** Completeness of evidence in retrieval-augmented legal question answering: a benchmark on Greek legislation. *Under review*.
+
+**[8]** Municipal Platforms in the Sustainable Sharing Economy: Designing On-Demand Mobility with Resident Drivers on a Tourist Island (with A. Korfiatis, P. Kourouthanassis and M. Argyropoulou). *Under review*.
+
+**[7]** Seasons below the island: night-time light and the strength of tourism seasonality in Greek municipal units (with D. Dousios and N. Tzokas). *Under review*.
+
+**[6]** Expensive labor, cheap tokens? Factor prices, absorptive capacity and the diffusion of artificial intelligence (with S. Bozikis and P. Kourouthanassis). *Under review*.
+
+**[5]** How much of Greek SMEs' credit-constraint gap do observable firm characteristics explain? Evidence from the SAFE survey, 2010 to 2026 (with M. Chondrogiannis). *Under preparation*.
+
+**[4]** AI Concealment in Software Development (with A. Karatzas). *Under preparation*.
+
+**[3]** What's in the Box: Optimizing Box Assortments for E-Commerce Fulfillment (with P. Kourouthanassis and C. Bardaki). *Under preparation*.
+
+**[2]** Capability or certification? Design reputation and the geography of international design awards (with D. Dousios and N. Tzokas). *Under preparation*.
+
+**[1]** Beyond the Mean: Entropy Trajectories Strengthen Classical Informetric Detectors of Machine-Generated Text (with M. Poulos and E. Varthis). *Under preparation*.
+
+---
+
 ## Released Software
 
 **[1]** <ins>Korfiatis, N.</ins> (2026). grangersearch: An R Package for Exhaustive Granger Causality Testing with Tidyverse Integration. *arXiv Preprint*. R package version 0.1.0 [arXiv](https://arxiv.org/abs/2601.01604) | [GitHub](https://github.com/nkorf/grangersearch) | [CRAN](https://doi.org/10.32614/CRAN.package.grangersearch)
@@ -153,26 +181,6 @@ _Note: CABS denotes classification ranked according to the Chartered Association
 **[2]** <ins>Korfiatis, N.</ins>, Poulos, M., & Bokos, G. (2006). Evaluating authoritative sources using social networks: an insight from Wikipedia. *Online Information Review*, Vol. 30, No. 3, pp. 252-262. **(CABS 1)** [DOI](https://doi.org/10.1108/14684520610675780)
 
 **[1]** Poulos, M., <ins>Korfiatis, N.</ins>, & Papavlassopoulos, S. (2004). Anti-Spam Filtering using Computational Geometry. *WSEAS Transactions on Information Science and Applications*, Vol. 1, No. 2, pp. 747-751.
-
----
-
-## Working Papers and Papers under Review
-
-**[8]** Detecting an indirect translation: a computational study of Solomos's Hymn to Liberty in English (1825) (with S. Alexaki). *Under review*.
-
-**[7]** Mileage, battery use and residual value of used electric vehicles (with K. Chalvatzis, A. Korfiatis and M. Argyropoulou). *Under review*.
-
-**[6]** Elite marriage and office after the loss of privilege: Evidence from the Ionian Islands (with S. Bozikis). *Under review*.
-
-**[5]** Completeness of evidence in retrieval-augmented legal question answering: a benchmark on Greek legislation. *Under review*.
-
-**[4]** Municipal Platforms in the Sustainable Sharing Economy: Designing On-Demand Mobility with Resident Drivers on a Tourist Island (with A. Korfiatis, P. Kourouthanassis and M. Argyropoulou). *Under review*.
-
-**[3]** Seasons below the island: night-time light and the strength of tourism seasonality in Greek municipal units (with D. Dousios and N. Tzokas). *Under review*.
-
-**[2]** Expensive labor, cheap tokens? Factor prices, absorptive capacity and the diffusion of artificial intelligence (with S. Bozikis and P. Kourouthanassis). *Under review*.
-
-**[1]** Identifying Latent Service Dimensions in Service Supply Chains Using Topic Modelling: An Analysis of Franchised and Independent Businesses (with N. Yang, A. Karatzas and D. Zissis). *SSRN Working Paper 4227662*. [DOI](https://doi.org/10.2139/ssrn.4227662)
 
 ---
 

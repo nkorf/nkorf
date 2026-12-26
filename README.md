@@ -51,6 +51,34 @@ ClinicalTrials.gov Identifier: **[NCT07521397](https://clinicaltrials.gov/study/
 <!-- CLINICAL_TRIALS_END -->
 
 ---
+## Working Papers and Papers under Review
+
+* Detecting an indirect translation: a computational study of Solomos's Hymn to Liberty in English (1825) (with S. Alexaki). _Under review_.
+
+* Mileage, battery use and residual value of used electric vehicles (with K. Chalvatzis, A. Korfiatis and M. Argyropoulou). _Under review_.
+
+* Elite marriage and office after the loss of privilege: Evidence from the Ionian Islands (with S. Bozikis). _Under review_.
+
+* Completeness of evidence in retrieval-augmented legal question answering: a benchmark on Greek legislation. _Under review_.
+
+* Municipal Platforms in the Sustainable Sharing Economy: Designing On-Demand Mobility with Resident Drivers on a Tourist Island (with A. Korfiatis, P. Kourouthanassis and M. Argyropoulou). _Under review_.
+
+* Seasons below the island: night-time light and the strength of tourism seasonality in Greek municipal units (with D. Dousios and N. Tzokas). _Under review_.
+
+* Expensive labor, cheap tokens? Factor prices, absorptive capacity and the diffusion of artificial intelligence (with S. Bozikis and P. Kourouthanassis). _Under review_.
+
+* How much of Greek SMEs' credit-constraint gap do observable firm characteristics explain? Evidence from the SAFE survey, 2010 to 2026 (with M. Chondrogiannis). _Under preparation_.
+
+* AI Concealment in Software Development (with A. Karatzas). _Under preparation_.
+
+* What's in the Box: Optimizing Box Assortments for E-Commerce Fulfillment (with P. Kourouthanassis and C. Bardaki). _Under preparation_.
+
+* Capability or certification? Design reputation and the geography of international design awards (with D. Dousios and N. Tzokas). _Under preparation_.
+
+* Beyond the Mean: Entropy Trajectories Strengthen Classical Informetric Detectors of Machine-Generated Text (with M. Poulos and E. Varthis). _Under preparation_.
+
+[See Full List](publications.md#working-papers-and-papers-under-review)
+
 ## Recent and Forthcoming Publications
 
 * Kyriazoglou, A., Papadopoulou, K., Korfiatis, N., Fostira, F., Pervana, S., Goussia, A., Petraki, K., Ferentinos, K., Tsoukalas, N., Vorrias, E., Vakalopoulos, I., Liontos, M., Christopoulou, A., Petrakis, G., Bournakis, E., Kalapanida, D., Fountzilas, E., Koumarianou, A., Binas, I., Tsiatas, M., Dimitrakopoulos, F., Nasi, D., Saridaki, Z., Psyrri, A., & Fountzilas, G. (2026). Beyond homologous recombination repair gene variants: TP53-associated survival trends across prostate cancer settings. _Current Oncology_, Forthcoming. ClinicalTrials.gov NCT04983628.
@@ -86,25 +114,6 @@ ClinicalTrials.gov Identifier: **[NCT07521397](https://clinicaltrials.gov/study/
 * Kleitsikas, C., Korfiatis, N., Leonardos, S., & Ventre, C. (2025). Bitcoin's Edge: Embedded Sentiment in Blockchain Transactional Data. _IEEE International Conference on Blockchain and Cryptocurrency 2025_, 1-5. [DOI](https://doi.org/10.1109/ICBC64466.2025.11114477)
 
 [See Full List](publications.md)
-
-## Working Papers and Papers under Review
-
-* Detecting an indirect translation: a computational study of Solomos's Hymn to Liberty in English (1825) (with S. Alexaki). _Under review_.
-
-* Mileage, battery use and residual value of used electric vehicles (with K. Chalvatzis, A. Korfiatis and M. Argyropoulou). _Under review_.
-
-* Elite marriage and office after the loss of privilege: Evidence from the Ionian Islands (with S. Bozikis). _Under review_.
-
-* Completeness of evidence in retrieval-augmented legal question answering: a benchmark on Greek legislation. _Under review_.
-
-* Municipal Platforms in the Sustainable Sharing Economy: Designing On-Demand Mobility with Resident Drivers on a Tourist Island (with A. Korfiatis, P. Kourouthanassis and M. Argyropoulou). _Under review_.
-
-* Seasons below the island: night-time light and the strength of tourism seasonality in Greek municipal units (with D. Dousios and N. Tzokas). _Under review_.
-
-* Expensive labor, cheap tokens? Factor prices, absorptive capacity and the diffusion of artificial intelligence (with S. Bozikis and P. Kourouthanassis). _Under review_.
-
-[See Full List](publications.md#working-papers-and-papers-under-review)
-
 
 ---
 ## Thesis Supervision

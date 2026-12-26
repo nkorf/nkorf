@@ -261,15 +261,24 @@ def load_bibtex(filename):
 # Section order and titles of the full list (publications.md). The site
 # nkorf.github.io imports numbered_by_category() so both number alike.
 CATEGORY_ORDER = [
+    ('workingpaper', 'Working Papers and Papers under Review'),
     ('software', 'Released Software'),
     ('dataset', 'Datasets and Benchmarks'),
     ('dissertation', 'Dissertations'),
     ('journal', 'Journal Articles'),
-    ('workingpaper', 'Working Papers and Papers under Review'),
     ('conference', 'Conference Proceedings'),
     ('book', 'Contributions in Books and Edited Volumes'),
     ('deliverable', 'Deliverables and Project Related Publications'),
 ]
+
+
+def section_sort_key(entry):
+    """Newest year first; within a year, papers under preparation after the rest.
+
+    sorted() is stable, so entries with equal keys keep their .bib order.
+    """
+    venue = entry.get('journal', '').replace('{', '').replace('}', '').strip().lower()
+    return (-int(entry.get('year', '0')), 1 if venue == 'under preparation' else 0)
 
 
 def numbered_by_category(entries):
@@ -286,8 +295,7 @@ def numbered_by_category(entries):
 
     groups = []
     for cat_key, cat_title in CATEGORY_ORDER:
-        cat_entries = sorted(categories.get(cat_key, []),
-                             key=lambda x: int(x.get('year', '0')), reverse=True)
+        cat_entries = sorted(categories.get(cat_key, []), key=section_sort_key)
         if not cat_entries:
             continue
         total = len(cat_entries)

@@ -14,29 +14,39 @@ _All publications grouped by year of publication_
 
 ## 2026
 
-**[20]** Detecting an indirect translation: a computational study of Solomos's Hymn to Liberty in English (1825) (with S. Alexaki). *Under review*.
+**[25]** Detecting an indirect translation: a computational study of Solomos's Hymn to Liberty in English (1825) (with S. Alexaki). *Under review*.
 
-**[19]** Fountzilas, E., Papadopoulou, K., <ins>Korfiatis, N.</ins>, Goussia, A., Christopoulou, A., Moirogiorgou, E., Tsoukalas, N., Petrakis, G., Gouedard, C., Zagouri, F., Stefanou, D., Kyriakou, F., Vorrias, E., Karageorgopoulou, S., Dimitrakopoulos, F., Vernadou, A., Murray, S., & Fountzilas, G. (2026). Detection of germline and somatic pathogenic variants in patients with de novo metastatic breast cancer (dnMBC) and assessment of their prognostic relevance: A Hellenic Cooperative Oncology Group (HeCOG) translational cohort study. *Clinical Cancer Research*, Vol. 32, No. 4_Supplement, pp. PS4-02-18. **(NCT05758948)** [DOI](https://doi.org/10.1158/1557-3265.SABCS25-PS4-02-18)
+**[24]** How much of Greek SMEs' credit-constraint gap do observable firm characteristics explain? Evidence from the SAFE survey, 2010 to 2026 (with M. Chondrogiannis). *Under preparation*.
 
-**[18]** Mileage, battery use and residual value of used electric vehicles (with K. Chalvatzis, A. Korfiatis and M. Argyropoulou). *Under review*.
+**[23]** Fountzilas, E., Papadopoulou, K., <ins>Korfiatis, N.</ins>, Goussia, A., Christopoulou, A., Moirogiorgou, E., Tsoukalas, N., Petrakis, G., Gouedard, C., Zagouri, F., Stefanou, D., Kyriakou, F., Vorrias, E., Karageorgopoulou, S., Dimitrakopoulos, F., Vernadou, A., Murray, S., & Fountzilas, G. (2026). Detection of germline and somatic pathogenic variants in patients with de novo metastatic breast cancer (dnMBC) and assessment of their prognostic relevance: A Hellenic Cooperative Oncology Group (HeCOG) translational cohort study. *Clinical Cancer Research*, Vol. 32, No. 4_Supplement, pp. PS4-02-18. **(NCT05758948)** [DOI](https://doi.org/10.1158/1557-3265.SABCS25-PS4-02-18)
 
-**[17]** Elite marriage and office after the loss of privilege: Evidence from the Ionian Islands (with S. Bozikis). *Under review*.
+**[22]** AI Concealment in Software Development (with A. Karatzas). *Under preparation*.
 
-**[16]** Completeness of evidence in retrieval-augmented legal question answering: a benchmark on Greek legislation. *Under review*.
+**[21]** What's in the Box: Optimizing Box Assortments for E-Commerce Fulfillment (with P. Kourouthanassis and C. Bardaki). *Under preparation*.
 
-**[15]** Municipal Platforms in the Sustainable Sharing Economy: Designing On-Demand Mobility with Resident Drivers on a Tourist Island (with A. Korfiatis, P. Kourouthanassis and M. Argyropoulou). *Under review*.
+**[20]** Capability or certification? Design reputation and the geography of international design awards (with D. Dousios and N. Tzokas). *Under preparation*.
 
-**[14]** Seasons below the island: night-time light and the strength of tourism seasonality in Greek municipal units (with D. Dousios and N. Tzokas). *Under review*.
+**[19]** Mileage, battery use and residual value of used electric vehicles (with K. Chalvatzis, A. Korfiatis and M. Argyropoulou). *Under review*.
 
-**[13]** Expensive labor, cheap tokens? Factor prices, absorptive capacity and the diffusion of artificial intelligence (with S. Bozikis and P. Kourouthanassis). *Under review*.
+**[18]** Elite marriage and office after the loss of privilege: Evidence from the Ionian Islands (with S. Bozikis). *Under review*.
 
-**[12]** Lakis, S., Tsolaki, E., <ins>Korfiatis, N.</ins>, Goussia, A., Kourea, H., Batistatou, A., Bobos, M., Papadopoulou, K., Charchanti, A., Bai, M., Tzaida, O., Petraki, K., Arapantoni, P., Koletsa, T., Pectasides, D., Koutras, A., Kalapanida, D., Dimitrakopoulos, F., Aravantinou-Fatorou, E., Spathas, N., Psyrri, A., Gogas, H., Zagouri, F., & Fountzilas, G. (2026). Clinico-pathological and genomic features of HER2-low early Breast Cancer (eBC). Results of retrospective analysis of seven adjuvant trials by the Hellenic Cooperative Oncology Group (HeCOG). *Clinical Cancer Research*, Vol. 32, No. 4_Supplement, pp. PS4-01-20. **(NCT07561346)** [DOI](https://doi.org/10.1158/1557-3265.SABCS25-PS4-01-20)
+**[17]** Completeness of evidence in retrieval-augmented legal question answering: a benchmark on Greek legislation. *Under review*.
 
-**[11]** <ins>Korfiatis, N.</ins> (2026). grangersearch: An R Package for Exhaustive Granger Causality Testing with Tidyverse Integration. *arXiv Preprint*. R package version 0.1.0 [arXiv](https://arxiv.org/abs/2601.01604) | [GitHub](https://github.com/nkorf/grangersearch) | [CRAN](https://doi.org/10.32614/CRAN.package.grangersearch)
+**[16]** Municipal Platforms in the Sustainable Sharing Economy: Designing On-Demand Mobility with Resident Drivers on a Tourist Island (with A. Korfiatis, P. Kourouthanassis and M. Argyropoulou). *Under review*.
 
-**[10]** <ins>Korfiatis, N.</ins>, Avlonitis, M., Kourouthanassis, P., Karyotis, V., Ghinis, S., Gjoni, V., & Gkinis, S. (2026). G3 Corfu Butterflies: A Small-Scale Benchmark for Long-Tailed Multi-Label Attribute Recognition. *Harvard Dataverse*. Version V1 [DOI](https://doi.org/10.7910/DVN/W6UMIR)
+**[15]** Seasons below the island: night-time light and the strength of tourism seasonality in Greek municipal units (with D. Dousios and N. Tzokas). *Under review*.
 
-**[9]** Papadopoulou, K., Kourea, H., Goussia, A., <ins>Korfiatis, N.</ins>, Koletsa, T., Tzaida, O., Bobos, M., Batistatou, A., Koumarianou, A., Aravantinou-Fatorou, E., Pectasides, D., Christopoulou, A., Linardou, H., Fountzila, E., Pentheroudakis, G., Koutras, A., Psyrri, A., Gogas, H., & Fountzilas, G. (2026). Profiling of 1491 tumors from four HeCOG early breast cancer (eBC) studies using targeted DNA sequencing and central pathology review. *ESMO Open*, Vol. 11. [DOI](https://doi.org/10.1016/j.esmoop.2026.107057)
+**[14]** Expensive labor, cheap tokens? Factor prices, absorptive capacity and the diffusion of artificial intelligence (with S. Bozikis and P. Kourouthanassis). *Under review*.
+
+**[13]** Lakis, S., Tsolaki, E., <ins>Korfiatis, N.</ins>, Goussia, A., Kourea, H., Batistatou, A., Bobos, M., Papadopoulou, K., Charchanti, A., Bai, M., Tzaida, O., Petraki, K., Arapantoni, P., Koletsa, T., Pectasides, D., Koutras, A., Kalapanida, D., Dimitrakopoulos, F., Aravantinou-Fatorou, E., Spathas, N., Psyrri, A., Gogas, H., Zagouri, F., & Fountzilas, G. (2026). Clinico-pathological and genomic features of HER2-low early Breast Cancer (eBC). Results of retrospective analysis of seven adjuvant trials by the Hellenic Cooperative Oncology Group (HeCOG). *Clinical Cancer Research*, Vol. 32, No. 4_Supplement, pp. PS4-01-20. **(NCT07561346)** [DOI](https://doi.org/10.1158/1557-3265.SABCS25-PS4-01-20)
+
+**[12]** <ins>Korfiatis, N.</ins> (2026). grangersearch: An R Package for Exhaustive Granger Causality Testing with Tidyverse Integration. *arXiv Preprint*. R package version 0.1.0 [arXiv](https://arxiv.org/abs/2601.01604) | [GitHub](https://github.com/nkorf/grangersearch) | [CRAN](https://doi.org/10.32614/CRAN.package.grangersearch)
+
+**[11]** <ins>Korfiatis, N.</ins>, Avlonitis, M., Kourouthanassis, P., Karyotis, V., Ghinis, S., Gjoni, V., & Gkinis, S. (2026). G3 Corfu Butterflies: A Small-Scale Benchmark for Long-Tailed Multi-Label Attribute Recognition. *Harvard Dataverse*. Version V1 [DOI](https://doi.org/10.7910/DVN/W6UMIR)
+
+**[10]** Papadopoulou, K., Kourea, H., Goussia, A., <ins>Korfiatis, N.</ins>, Koletsa, T., Tzaida, O., Bobos, M., Batistatou, A., Koumarianou, A., Aravantinou-Fatorou, E., Pectasides, D., Christopoulou, A., Linardou, H., Fountzila, E., Pentheroudakis, G., Koutras, A., Psyrri, A., Gogas, H., & Fountzilas, G. (2026). Profiling of 1491 tumors from four HeCOG early breast cancer (eBC) studies using targeted DNA sequencing and central pathology review. *ESMO Open*, Vol. 11. [DOI](https://doi.org/10.1016/j.esmoop.2026.107057)
+
+**[9]** Beyond the Mean: Entropy Trajectories Strengthen Classical Informetric Detectors of Machine-Generated Text (with M. Poulos and E. Varthis). *Under preparation*.
 
 **[8]** Razis, E., Papadopoulou, K., <ins>Korfiatis, N.</ins>, Christodoulou, C., Kourea, H., Goussia, A., Tzaida, O., Batistatou, A., Mamilos, A., Markopoulos, C., Venizelos, V., Xepapadakis, G., Skarlos, P., Pentheroudakis, G., Pectasides, D., Koutras, A., Christopoulou, A., Psyrri, A., Gogas, H., Zagouri, F., & Fountzilas, G. (2026). Brain as a site of first recurrence after adjuvant therapy for early breast cancer: Mining the Hellenic Cooperative Oncology Group database. The BRACE study. *Breast Cancer Research and Treatment*, Vol. 220, No. 1, pp. 24. [DOI](https://doi.org/10.1007/s10549-026-08085-2)
 
@@ -104,13 +114,11 @@ _All publications grouped by year of publication_
 
 ## 2023
 
-**[4]** Argyropoulou, M., Zissis, D., <ins>Korfiatis, N.</ins>, & Zampou, E. (2023). Horizontal collaboration in the last mile distribution: Gauging managerial response to disruption and abnormal demand. *Benchmarking: An International Journal*, Vol. 30, No. 2, pp. 460–474. **(CABS 1)** [DOI](https://doi.org/10.1108/BIJ-06-2021-0328)
+**[3]** Argyropoulou, M., Zissis, D., <ins>Korfiatis, N.</ins>, & Zampou, E. (2023). Horizontal collaboration in the last mile distribution: Gauging managerial response to disruption and abnormal demand. *Benchmarking: An International Journal*, Vol. 30, No. 2, pp. 460–474. **(CABS 1)** [DOI](https://doi.org/10.1108/BIJ-06-2021-0328)
 
-**[3]** Karatzas, A., Papadopoulos, G., Stamolampros, P., Raja, J., & <ins>Korfiatis, N.</ins> (2023). Front- and back-end employee satisfaction during service transition. *International Journal of Operations and Production Management*, Vol. 43, No. 7, pp. 1121–1147. **(CABS 4)** [DOI](https://doi.org/10.1108/IJOPM-06-2022-0352)
+**[2]** Karatzas, A., Papadopoulos, G., Stamolampros, P., Raja, J., & <ins>Korfiatis, N.</ins> (2023). Front- and back-end employee satisfaction during service transition. *International Journal of Operations and Production Management*, Vol. 43, No. 7, pp. 1121–1147. **(CABS 4)** [DOI](https://doi.org/10.1108/IJOPM-06-2022-0352)
 
-**[2]** Linardou, H., Kosmidis, T., Papadopoulou, K., <ins>Korfiatis, N.</ins>, Lampaki, S., Psyrri, A., Fountzilas, E., Christopoulou, A., Samantas, E., Vagionas, A., Mountzios, G., Gkoumas, G., Tsoukalas, N., Athanasiadis, I., Bafaloukos, D., Panopoulos, C., Koufaki, M., Vozikis, A., Fountzilas, G., & Kosmidis, P. (2023). Clinical and molecular study with digital support of advanced non-small cell lung cancer patients: SNF-CLIMEDIN, a prospective randomized Hellenic Cooperative Oncology Group study. *Annals of Oncology*, Vol. 34, pp. S816-S817. **(NCT05372081)** [DOI](https://doi.org/10.1016/j.annonc.2023.09.2466)
-
-**[1]** Identifying Latent Service Dimensions in Service Supply Chains Using Topic Modelling: An Analysis of Franchised and Independent Businesses (with N. Yang, A. Karatzas and D. Zissis). *SSRN Working Paper 4227662*. [DOI](https://doi.org/10.2139/ssrn.4227662)
+**[1]** Linardou, H., Kosmidis, T., Papadopoulou, K., <ins>Korfiatis, N.</ins>, Lampaki, S., Psyrri, A., Fountzilas, E., Christopoulou, A., Samantas, E., Vagionas, A., Mountzios, G., Gkoumas, G., Tsoukalas, N., Athanasiadis, I., Bafaloukos, D., Panopoulos, C., Koufaki, M., Vozikis, A., Fountzilas, G., & Kosmidis, P. (2023). Clinical and molecular study with digital support of advanced non-small cell lung cancer patients: SNF-CLIMEDIN, a prospective randomized Hellenic Cooperative Oncology Group study. *Annals of Oncology*, Vol. 34, pp. S816-S817. **(NCT05372081)** [DOI](https://doi.org/10.1016/j.annonc.2023.09.2466)
 
 ---
 
