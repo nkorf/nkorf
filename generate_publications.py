@@ -54,6 +54,29 @@ def is_owner(author):
     return 'korfiatis' in last.lower() and is_owner_initial(first)
 
 
+def coauthors_with(authors_str):
+    """Co-authors other than the owner as 'S. Alexaki, P. Kourouthanassis and M. Argyropoulou'.
+
+    Used for working papers, which are listed as 'Title (with ...)'.
+    Returns '' for a solo paper.
+    """
+    names = []
+    for author in [a.strip() for a in authors_str.replace('\n', ' ').split(' and ') if a.strip()]:
+        if is_owner(author):
+            continue
+        author = author.replace('{', '').replace('}', '')
+        if ',' in author:
+            last, first = [x.strip() for x in author.split(',', 1)]
+        else:
+            parts = author.split()
+            last, first = parts[-1], ' '.join(parts[:-1])
+        initials = ' '.join(n[0].upper() + '.' for n in first.replace('.', ' ').split() if n)
+        names.append(f"{initials} {last}".strip())
+    if len(names) > 1:
+        return ', '.join(names[:-1]) + ' and ' + names[-1]
+    return names[0] if names else ''
+
+
 def format_authors_apa(authors_str, highlight_author="Korfiatis"):
     """Format authors in APA style: Last, F.I., Last, F.I., & Last, F.I.
 
@@ -126,7 +149,12 @@ def format_entry_apa(entry):
     cabs = entry.get('cabs', '')  # Custom field for CABS ranking
     nct = entry.get('nct', '')  # Custom field for clinical trial ID
 
-    result = f"{authors} ({year}). {title}."
+    if entry.get('category', '') == 'workingpaper':
+        # Working papers: title first, co-authors in a parenthesis, no year
+        others = coauthors_with(entry.get('author', ''))
+        result = f"{title} (with {others})." if others else f"{title}."
+    else:
+        result = f"{authors} ({year}). {title}."
 
     if entry_type == 'article':
         if journal:

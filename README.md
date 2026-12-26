@@ -89,15 +89,15 @@ ClinicalTrials.gov Identifier: **[NCT07521397](https://clinicaltrials.gov/study/
 
 ## Working Papers and Papers under Review
 
-* Alexaki, S., & Korfiatis, N. (2026). Detecting an indirect translation: a computational study of Solomos's Hymn to Liberty in English (1825). _Under review_.
+* Detecting an indirect translation: a computational study of Solomos's Hymn to Liberty in English (1825) (with S. Alexaki). _Under review_.
 
-* Korfiatis, N., Chalvatzis, K., Korfiatis, A., & Argyropoulou, M. (2026). Mileage, battery use and residual value of used electric vehicles. _Under review_.
+* Mileage, battery use and residual value of used electric vehicles (with K. Chalvatzis, A. Korfiatis and M. Argyropoulou). _Under review_.
 
-* Korfiatis, N., & Bozikis, S. (2026). Elite marriage and office after the loss of privilege: Evidence from the Ionian Islands. _Under review_.
+* Elite marriage and office after the loss of privilege: Evidence from the Ionian Islands (with S. Bozikis). _Under review_.
 
-* Korfiatis, N. (2026). Completeness of evidence in retrieval-augmented legal question answering: a benchmark on Greek legislation. _Under review_.
+* Completeness of evidence in retrieval-augmented legal question answering: a benchmark on Greek legislation. _Under review_.
 
-* Korfiatis, A., Kourouthanassis, P., Argyropoulou, M., & Korfiatis, N. (2026). Municipal Platforms in the Sustainable Sharing Economy: Designing On-Demand Mobility with Resident Drivers on a Tourist Island. _Under review_.
+* Municipal Platforms in the Sustainable Sharing Economy: Designing On-Demand Mobility with Resident Drivers on a Tourist Island (with A. Korfiatis, P. Kourouthanassis and M. Argyropoulou). _Under review_.
 
 [See Full List](publications.md#working-papers-and-papers-under-review)
 

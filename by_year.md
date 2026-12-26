@@ -14,17 +14,17 @@ _All publications grouped by year of publication_
 
 ## 2026
 
-**[18]** Alexaki, S., & <ins>Korfiatis, N.</ins> (2026). Detecting an indirect translation: a computational study of Solomos's Hymn to Liberty in English (1825). *Under review*.
+**[18]** Detecting an indirect translation: a computational study of Solomos's Hymn to Liberty in English (1825) (with S. Alexaki). *Under review*.
 
 **[17]** Fountzilas, E., Papadopoulou, K., <ins>Korfiatis, N.</ins>, Goussia, A., Christopoulou, A., Moirogiorgou, E., Tsoukalas, N., Petrakis, G., Gouedard, C., Zagouri, F., Stefanou, D., Kyriakou, F., Vorrias, E., Karageorgopoulou, S., Dimitrakopoulos, F., Vernadou, A., Murray, S., & Fountzilas, G. (2026). Detection of germline and somatic pathogenic variants in patients with de novo metastatic breast cancer (dnMBC) and assessment of their prognostic relevance: A Hellenic Cooperative Oncology Group (HeCOG) translational cohort study. *Clinical Cancer Research*, Vol. 32, No. 4_Supplement, pp. PS4-02-18. **(NCT05758948)** [DOI](https://doi.org/10.1158/1557-3265.SABCS25-PS4-02-18)
 
-**[16]** <ins>Korfiatis, N.</ins>, Chalvatzis, K., Korfiatis, A., & Argyropoulou, M. (2026). Mileage, battery use and residual value of used electric vehicles. *Under review*.
+**[16]** Mileage, battery use and residual value of used electric vehicles (with K. Chalvatzis, A. Korfiatis and M. Argyropoulou). *Under review*.
 
-**[15]** <ins>Korfiatis, N.</ins>, & Bozikis, S. (2026). Elite marriage and office after the loss of privilege: Evidence from the Ionian Islands. *Under review*.
+**[15]** Elite marriage and office after the loss of privilege: Evidence from the Ionian Islands (with S. Bozikis). *Under review*.
 
-**[14]** <ins>Korfiatis, N.</ins> (2026). Completeness of evidence in retrieval-augmented legal question answering: a benchmark on Greek legislation. *Under review*.
+**[14]** Completeness of evidence in retrieval-augmented legal question answering: a benchmark on Greek legislation. *Under review*.
 
-**[13]** Korfiatis, A., Kourouthanassis, P., Argyropoulou, M., & <ins>Korfiatis, N.</ins> (2026). Municipal Platforms in the Sustainable Sharing Economy: Designing On-Demand Mobility with Resident Drivers on a Tourist Island. *Under review*.
+**[13]** Municipal Platforms in the Sustainable Sharing Economy: Designing On-Demand Mobility with Resident Drivers on a Tourist Island (with A. Korfiatis, P. Kourouthanassis and M. Argyropoulou). *Under review*.
 
 **[12]** Lakis, S., Tsolaki, E., <ins>Korfiatis, N.</ins>, Goussia, A., Kourea, H., Batistatou, A., Bobos, M., Papadopoulou, K., Charchanti, A., Bai, M., Tzaida, O., Petraki, K., Arapantoni, P., Koletsa, T., Pectasides, D., Koutras, A., Kalapanida, D., Dimitrakopoulos, F., Aravantinou-Fatorou, E., Spathas, N., Psyrri, A., Gogas, H., Zagouri, F., & Fountzilas, G. (2026). Clinico-pathological and genomic features of HER2-low early Breast Cancer (eBC). Results of retrospective analysis of seven adjuvant trials by the Hellenic Cooperative Oncology Group (HeCOG). *Clinical Cancer Research*, Vol. 32, No. 4_Supplement, pp. PS4-01-20. **(NCT07561346)** [DOI](https://doi.org/10.1158/1557-3265.SABCS25-PS4-01-20)
 
@@ -106,7 +106,7 @@ _All publications grouped by year of publication_
 
 **[2]** Linardou, H., Kosmidis, T., Papadopoulou, K., <ins>Korfiatis, N.</ins>, Lampaki, S., Psyrri, A., Fountzilas, E., Christopoulou, A., Samantas, E., Vagionas, A., Mountzios, G., Gkoumas, G., Tsoukalas, N., Athanasiadis, I., Bafaloukos, D., Panopoulos, C., Koufaki, M., Vozikis, A., Fountzilas, G., & Kosmidis, P. (2023). Clinical and molecular study with digital support of advanced non-small cell lung cancer patients: SNF-CLIMEDIN, a prospective randomized Hellenic Cooperative Oncology Group study. *Annals of Oncology*, Vol. 34, pp. S816-S817. **(NCT05372081)** [DOI](https://doi.org/10.1016/j.annonc.2023.09.2466)
 
-**[1]** Yang, N., <ins>Korfiatis, N.</ins>, Karatzas, A., & Zissis, D. (2023). Identifying Latent Service Dimensions in Service Supply Chains Using Topic Modelling: An Analysis of Franchised and Independent Businesses. *SSRN Working Paper 4227662*. [DOI](https://doi.org/10.2139/ssrn.4227662)
+**[1]** Identifying Latent Service Dimensions in Service Supply Chains Using Topic Modelling: An Analysis of Franchised and Independent Businesses (with N. Yang, A. Karatzas and D. Zissis). *SSRN Working Paper 4227662*. [DOI](https://doi.org/10.2139/ssrn.4227662)
 
 ---
 
