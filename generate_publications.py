@@ -34,6 +34,26 @@ TRIAL_INFO = {
 CANCER_ORDER = ['Lung Cancer', 'Colorectal Cancer', 'Pancreatic Cancer', 'Prostate Cancer', 'Breast Cancer']
 
 
+def is_owner_initial(first):
+    """True when the given names start with N (Nikolaos), or are absent.
+
+    Other Korfiatis co-authors (e.g. Korfiatis, A.) are not the owner.
+    """
+    first = first.replace('{', '').replace('}', '').strip()
+    return not first or first[:1].upper() == 'N'
+
+
+def is_owner(author):
+    """True for the owner's own name in a BibTeX author string."""
+    author = author.strip()
+    if ',' in author:
+        last, first = [x.strip() for x in author.split(',', 1)]
+    else:
+        parts = author.split()
+        last, first = (parts[-1], ' '.join(parts[:-1])) if parts else ('', '')
+    return 'korfiatis' in last.lower() and is_owner_initial(first)
+
+
 def format_authors_apa(authors_str, highlight_author="Korfiatis"):
     """Format authors in APA style: Last, F.I., Last, F.I., & Last, F.I.
 
@@ -70,7 +90,7 @@ def format_authors_apa(authors_str, highlight_author="Korfiatis"):
             author_formatted = last
 
         # Highlight the specified author with underline
-        if highlight_author and highlight_author.lower() in last.lower():
+        if highlight_author and highlight_author.lower() in last.lower() and is_owner_initial(first):
             author_formatted = f"<ins>{author_formatted}</ins>"
 
         formatted.append(author_formatted)
@@ -217,7 +237,7 @@ CATEGORY_ORDER = [
     ('dataset', 'Datasets and Benchmarks'),
     ('dissertation', 'Dissertations'),
     ('journal', 'Journal Articles'),
-    ('workingpaper', 'Working Papers'),
+    ('workingpaper', 'Working Papers and Papers under Review'),
     ('conference', 'Conference Proceedings'),
     ('book', 'Contributions in Books and Edited Volumes'),
     ('deliverable', 'Deliverables and Project Related Publications'),
@@ -493,7 +513,7 @@ def generate_policy_citations(entries, output_file='policy_citations.md'):
         authors = [a.strip() for a in authors_str.replace('\n', ' ').split(' and ')]
         coauthors = []
         for author in authors:
-            if 'korfiatis' not in author.lower():
+            if not is_owner(author):
                 # Handle "Last, First" format
                 if ',' in author:
                     parts = author.split(',', 1)
@@ -622,7 +642,7 @@ def format_authors_latex(authors_str, highlight_author="Korfiatis"):
         author_formatted = author_formatted.replace('&', '\\&')
 
         # Highlight the specified author with underline
-        if highlight_author and highlight_author.lower() in last.lower():
+        if highlight_author and highlight_author.lower() in last.lower() and is_owner_initial(first):
             author_formatted = f"\\underline{{{author_formatted}}}"
 
         formatted.append(author_formatted)

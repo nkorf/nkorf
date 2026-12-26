@@ -156,7 +156,17 @@ _Note: CABS denotes classification ranked according to the Chartered Association
 
 ---
 
-## Working Papers
+## Working Papers and Papers under Review
+
+**[6]** Alexaki, S., & <ins>Korfiatis, N.</ins> (2026). Detecting an indirect translation: a computational study of Solomos's Hymn to Liberty in English (1825). *Under review*.
+
+**[5]** <ins>Korfiatis, N.</ins>, Chalvatzis, K., Korfiatis, A., & Argyropoulou, M. (2026). Mileage, battery use and residual value of used electric vehicles. *Under review*.
+
+**[4]** <ins>Korfiatis, N.</ins>, & Bozikis, S. (2026). Elite marriage and office after the loss of privilege: Evidence from the Ionian Islands. *Under review*.
+
+**[3]** <ins>Korfiatis, N.</ins> (2026). Completeness of evidence in retrieval-augmented legal question answering: a benchmark on Greek legislation. *Under review*.
+
+**[2]** Korfiatis, A., Kourouthanassis, P., Argyropoulou, M., & <ins>Korfiatis, N.</ins> (2026). Municipal Platforms in the Sustainable Sharing Economy: Designing On-Demand Mobility with Resident Drivers on a Tourist Island. *Under review*.
 
 **[1]** Yang, N., <ins>Korfiatis, N.</ins>, Karatzas, A., & Zissis, D. (2023). Identifying Latent Service Dimensions in Service Supply Chains Using Topic Modelling: An Analysis of Franchised and Independent Businesses. *SSRN Working Paper 4227662*. [DOI](https://doi.org/10.2139/ssrn.4227662)
 
