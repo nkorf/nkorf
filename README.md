@@ -99,6 +99,10 @@ ClinicalTrials.gov Identifier: **[NCT07521397](https://clinicaltrials.gov/study/
 
 * Municipal Platforms in the Sustainable Sharing Economy: Designing On-Demand Mobility with Resident Drivers on a Tourist Island (with A. Korfiatis, P. Kourouthanassis and M. Argyropoulou). _Under review_.
 
+* Seasons below the island: night-time light and the strength of tourism seasonality in Greek municipal units (with D. Dousios and N. Tzokas). _Under review_.
+
+* Expensive labor, cheap tokens? Factor prices, absorptive capacity and the diffusion of artificial intelligence (with S. Bozikis and P. Kourouthanassis). _Under review_.
+
 [See Full List](publications.md#working-papers-and-papers-under-review)
 
 

@@ -158,15 +158,19 @@ _Note: CABS denotes classification ranked according to the Chartered Association
 
 ## Working Papers and Papers under Review
 
-**[6]** Detecting an indirect translation: a computational study of Solomos's Hymn to Liberty in English (1825) (with S. Alexaki). *Under review*.
+**[8]** Detecting an indirect translation: a computational study of Solomos's Hymn to Liberty in English (1825) (with S. Alexaki). *Under review*.
 
-**[5]** Mileage, battery use and residual value of used electric vehicles (with K. Chalvatzis, A. Korfiatis and M. Argyropoulou). *Under review*.
+**[7]** Mileage, battery use and residual value of used electric vehicles (with K. Chalvatzis, A. Korfiatis and M. Argyropoulou). *Under review*.
 
-**[4]** Elite marriage and office after the loss of privilege: Evidence from the Ionian Islands (with S. Bozikis). *Under review*.
+**[6]** Elite marriage and office after the loss of privilege: Evidence from the Ionian Islands (with S. Bozikis). *Under review*.
 
-**[3]** Completeness of evidence in retrieval-augmented legal question answering: a benchmark on Greek legislation. *Under review*.
+**[5]** Completeness of evidence in retrieval-augmented legal question answering: a benchmark on Greek legislation. *Under review*.
 
-**[2]** Municipal Platforms in the Sustainable Sharing Economy: Designing On-Demand Mobility with Resident Drivers on a Tourist Island (with A. Korfiatis, P. Kourouthanassis and M. Argyropoulou). *Under review*.
+**[4]** Municipal Platforms in the Sustainable Sharing Economy: Designing On-Demand Mobility with Resident Drivers on a Tourist Island (with A. Korfiatis, P. Kourouthanassis and M. Argyropoulou). *Under review*.
+
+**[3]** Seasons below the island: night-time light and the strength of tourism seasonality in Greek municipal units (with D. Dousios and N. Tzokas). *Under review*.
+
+**[2]** Expensive labor, cheap tokens? Factor prices, absorptive capacity and the diffusion of artificial intelligence (with S. Bozikis and P. Kourouthanassis). *Under review*.
 
 **[1]** Identifying Latent Service Dimensions in Service Supply Chains Using Topic Modelling: An Analysis of Franchised and Independent Businesses (with N. Yang, A. Karatzas and D. Zissis). *SSRN Working Paper 4227662*. [DOI](https://doi.org/10.2139/ssrn.4227662)
 
