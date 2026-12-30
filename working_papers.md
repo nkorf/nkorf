@@ -4,6 +4,8 @@
 
 ---
 
+## Under Review
+
 **[33]** Detecting an indirect translation: a computational study of Solomos's Hymn to Liberty in English (1825) (with S. Alexaki). *Under review*.
 
 **[32]** Firm heterogeneity and the credit constraints of Greek SMEs: an assessment using euro-area counterfactuals (with M. Chondrogiannis). *Under review*.
@@ -23,6 +25,10 @@
 **[25]** Entropy Trajectories as an Informetric Signature of Human- and Machine-Generated Text (with E. Varthis and M. Poulos). *Under review*.
 
 **[24]** Template diplomacy: Period and partner in Greece's tourism agreements, 1959 to 2025 (with A. Stogiannos and M. Botsis). *Under review*.
+
+---
+
+## Under Preparation
 
 **[23]** Bigger Ships, New Hubs? Concentration without Cumulative Advantage among the Principal Ports outside the United Kingdom, 1850 to 1902 (with S. Bozikis). *Under preparation*.
 

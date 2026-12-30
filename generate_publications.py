@@ -346,15 +346,34 @@ def generate_working_papers(entries, output_file='working_papers.md'):
         "",
         "# Working Papers and Papers under Review",
         "",
-        "---",
-        "",
     ]
 
+    # One subsection per status word in the `journal` field, in this order.
+    # Numbers stay continuous across subsections.
+    subsections = [('under review', 'Under Review'), ('under preparation', 'Under Preparation')]
+    numbered = []
+    for cat_key, _, group in numbered_by_category(entries):
+        if cat_key == 'workingpaper':
+            numbered = group
+
+    def status_of(entry):
+        return entry.get('journal', '').replace('{', '').replace('}', '').strip().lower()
+
+    known = {key for key, _ in subsections}
+    other = [(n, e) for n, e in numbered if status_of(e) not in known]
+    if other:
+        print(f"WARNING: working papers with an unknown status left out: {[e.get('ID') for _, e in other]}")
+
     count = 0
-    for cat_key, _, numbered in numbered_by_category(entries):
-        if cat_key != 'workingpaper':
+    for status, heading in subsections:
+        group = [(n, e) for n, e in numbered if status_of(e) == status]
+        if not group:
             continue
-        for num, entry in numbered:
+        lines.append("---")
+        lines.append("")
+        lines.append(f"## {heading}")
+        lines.append("")
+        for num, entry in group:
             lines.append(f"**[{num}]** {format_entry_apa(entry)}")
             lines.append("")
             count += 1
