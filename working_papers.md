@@ -50,13 +50,7 @@
 
 **[14]** Minimum or maximum differentiation? Hotelling's principle and the content of online reviews (with D. Dousios and N. Tzokas). *Under preparation*.
 
-**[13]** Η Ιόνιος Ακαδημία στις μαρτυρίες ξένων επισκεπτών της Κέρκυρας (1824-1864). *Under preparation*.
-
 **[12]** New Offices, Old Alliances: The Ionian Nobilities after the Fall of Venice, 1670 to 1920 (with S. Bozikis). *Under preparation*.
-
-**[11]** Δημογραφικές μεταβολές στην Κέρκυρα από την Ένωση ως σήμερα. Γεννήσεις, θάνατοι και μετακινήσεις. *Under preparation*.
-
-**[10]** Ο Χριστόφορος Κοντόκαλης και το Κοντόκαλι της Κέρκυρας. Αρχειακά τεκμήρια, τοπωνύμιο και παράδοση. *Under preparation*.
 
 **[9]** League design, market size and the predictability of football matches (with L. Symeonidis). *Under preparation*.
 
@@ -73,5 +67,3 @@
 **[3]** Service-as-Software and the Programmatic Use of Generative AI: Which Tasks Reach Full Automation? (with P. Kourouthanassis). *Under preparation*.
 
 **[2]** Who Checks the Agent? Formal and Informal Control When Work Is Delegated to AI Coding Agents (with P. Kourouthanassis). *Under preparation*.
-
-**[1]** Η Βιβλιοθήκη της Βρετανικής Φρουράς της Κέρκυρας και τα βιβλία της στο Χάλιφαξ της Νέας Σκωτίας (with M. Poulos). *Under preparation*.
