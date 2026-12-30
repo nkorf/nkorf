@@ -55,9 +55,11 @@ ClinicalTrials.gov Identifier: **[NCT07521397](https://clinicaltrials.gov/study/
 
 * Detecting an indirect translation: a computational study of Solomos's Hymn to Liberty in English (1825) (with S. Alexaki). _Under review_.
 
-* Mileage, battery use and residual value of used electric vehicles (with K. Chalvatzis, A. Korfiatis and M. Argyropoulou). _Under review_.
+* Firm heterogeneity and the credit constraints of Greek SMEs: an assessment using euro-area counterfactuals (with M. Chondrogiannis). _Under review_.
 
-* Elite marriage and office after the loss of privilege: Evidence from the Ionian Islands (with S. Bozikis). _Under review_.
+* Functional but incomplete relief packages: A lexicographic allocation model under inventory and transportation scarcity (with P. Dimitriou, V. Karyotis and P. Kourouthanassis). _Under review_.
+
+* Mileage, battery use and residual value of used electric vehicles (with K. Chalvatzis, A. Korfiatis and M. Argyropoulou). _Under review_.
 
 * Completeness of evidence in retrieval-augmented legal question answering: a benchmark on Greek legislation. _Under review_.
 
@@ -66,6 +68,10 @@ ClinicalTrials.gov Identifier: **[NCT07521397](https://clinicaltrials.gov/study/
 * Seasons below the island: night-time light and the strength of tourism seasonality in Greek municipal units (with D. Dousios and N. Tzokas). _Under review_.
 
 * Expensive labor, cheap tokens? Factor prices, absorptive capacity and the diffusion of artificial intelligence (with S. Bozikis and P. Kourouthanassis). _Under review_.
+
+* Entropy Trajectories as an Informetric Signature of Human- and Machine-Generated Text (with E. Varthis and M. Poulos). _Under review_.
+
+* Template diplomacy: Period and partner in Greece's tourism agreements, 1959 to 2025 (with A. Stogiannos and M. Botsis). _Under review_.
 
 [See Full List](working_papers.md)
 
