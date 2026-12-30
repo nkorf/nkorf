@@ -308,7 +308,7 @@ def generate_markdown(entries, output_file='publications.md'):
     """Generate markdown file from BibTeX entries."""
 
     lines = [
-        "[[CABS Ranked]](ref.md)  [[By Year]](by_year.md)  [[Clinical Trials]](clinical_trials.md)  [[Policy Impact]](policy_citations.md)",
+        "[[Working Papers]](working_papers.md)  [[CABS Ranked]](ref.md)  [[By Year]](by_year.md)  [[Clinical Trials]](clinical_trials.md)  [[Policy Impact]](policy_citations.md)",
         "",
         "# Full List of Publications (Chronological Order)",
         "",
@@ -316,7 +316,10 @@ def generate_markdown(entries, output_file='publications.md'):
         "",
     ]
 
-    for _, cat_title, numbered in numbered_by_category(entries):
+    for cat_key, cat_title, numbered in numbered_by_category(entries):
+        if cat_key == 'workingpaper':
+            # Listed on their own page, working_papers.md
+            continue
         lines.append("---")
         lines.append("")
         lines.append(f"## {cat_title}")
@@ -331,6 +334,35 @@ def generate_markdown(entries, output_file='publications.md'):
         f.write('\n'.join(lines))
 
     print(f"Generated {output_file} with {len(entries)} entries")
+
+
+def generate_working_papers(entries, output_file='working_papers.md'):
+    """Generate the working papers page: papers under review first, then those
+    under preparation. Numbers come from numbered_by_category(), so they match
+    the site nkorf.github.io."""
+
+    lines = [
+        "[[Publications List]](publications.md)  [[CABS Ranked]](ref.md)  [[By Year]](by_year.md)  [[Clinical Trials]](clinical_trials.md)  [[Policy Impact]](policy_citations.md)",
+        "",
+        "# Working Papers and Papers under Review",
+        "",
+        "---",
+        "",
+    ]
+
+    count = 0
+    for cat_key, _, numbered in numbered_by_category(entries):
+        if cat_key != 'workingpaper':
+            continue
+        for num, entry in numbered:
+            lines.append(f"**[{num}]** {format_entry_apa(entry)}")
+            lines.append("")
+            count += 1
+
+    with open(output_file, 'w', encoding='utf-8') as f:
+        f.write('\n'.join(lines))
+
+    print(f"Generated {output_file} with {count} working papers")
 
 
 def generate_clinical_trials(entries, output_file='clinical_trials.md'):
@@ -360,7 +392,7 @@ def generate_clinical_trials(entries, output_file='clinical_trials.md'):
     cancer_order = CANCER_ORDER
 
     lines = [
-        "[[Publications List]](publications.md)  [[CABS Ranked]](ref.md)  [[By Year]](by_year.md)  [[Policy Impact]](policy_citations.md)",
+        "[[Working Papers]](working_papers.md)  [[Publications List]](publications.md)  [[CABS Ranked]](ref.md)  [[By Year]](by_year.md)  [[Policy Impact]](policy_citations.md)",
         "",
         "# Clinical Trials",
         "",
@@ -422,7 +454,7 @@ def generate_cabs_ranked(entries, output_file='ref.md'):
     cabs_order = ['4', '3', '2', '1']
 
     lines = [
-        "[[Publications List]](publications.md)  [[By Year]](by_year.md)  [[Clinical Trials]](clinical_trials.md)  [[Policy Impact]](policy_citations.md)",
+        "[[Working Papers]](working_papers.md)  [[Publications List]](publications.md)  [[By Year]](by_year.md)  [[Clinical Trials]](clinical_trials.md)  [[Policy Impact]](policy_citations.md)",
         "",
         "# CABS Ranked Publications",
         "",
@@ -469,7 +501,7 @@ def generate_by_year(entries, output_file='by_year.md'):
     sorted_years = sorted(year_groups.keys(), key=lambda x: int(x) if x.isdigit() else 0, reverse=True)
 
     lines = [
-        "[[Publications List]](publications.md)  [[CABS Ranked]](ref.md)  [[Clinical Trials]](clinical_trials.md)  [[Policy Impact]](policy_citations.md)",
+        "[[Working Papers]](working_papers.md)  [[Publications List]](publications.md)  [[CABS Ranked]](ref.md)  [[Clinical Trials]](clinical_trials.md)  [[Policy Impact]](policy_citations.md)",
         "",
         "# Publications by Year",
         "",
@@ -532,7 +564,7 @@ def generate_policy_citations(entries, output_file='policy_citations.md'):
             total_patents += len(patent_str.split(';;'))
 
     lines = [
-        "[[Publications List]](publications.md)  [[CABS Ranked]](ref.md)  [[By Year]](by_year.md)  [[Clinical Trials]](clinical_trials.md)",
+        "[[Working Papers]](working_papers.md)  [[Publications List]](publications.md)  [[CABS Ranked]](ref.md)  [[By Year]](by_year.md)  [[Clinical Trials]](clinical_trials.md)",
         "",
         "# Policy Impact",
         "",
@@ -970,6 +1002,7 @@ def update_readme_clinical_trials(entries, readme_file='README.md'):
 if __name__ == '__main__':
     entries = load_bibtex('publications.bib')
     generate_markdown(entries)
+    generate_working_papers(entries)
     generate_clinical_trials(entries)
     generate_cabs_ranked(entries)
     generate_by_year(entries)

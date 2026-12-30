@@ -1,6 +1,6 @@
 # Welcome
 
-[[Publications List]](publications.md)  [[CABS Ranked]](ref.md)  [[Clinical Trials]](clinical_trials.md)  [[Supervision]](#thesis-supervision)  [[Academic CV]](cv_academic/nikolaos_korfiatis_academic_cv.pdf)
+[[Working Papers]](working_papers.md)  [[Publications List]](publications.md)  [[CABS Ranked]](ref.md)  [[Clinical Trials]](clinical_trials.md)  [[Supervision]](#thesis-supervision)  [[Academic CV]](cv_academic/nikolaos_korfiatis_academic_cv.pdf)
 
 ---
 ## About
@@ -67,17 +67,7 @@ ClinicalTrials.gov Identifier: **[NCT07521397](https://clinicaltrials.gov/study/
 
 * Expensive labor, cheap tokens? Factor prices, absorptive capacity and the diffusion of artificial intelligence (with S. Bozikis and P. Kourouthanassis). _Under review_.
 
-* How much of Greek SMEs' credit-constraint gap do observable firm characteristics explain? Evidence from the SAFE survey, 2010 to 2026 (with M. Chondrogiannis). _Under preparation_.
-
-* AI Concealment in Software Development (with A. Karatzas). _Under preparation_.
-
-* What's in the Box: Optimizing Box Assortments for E-Commerce Fulfillment (with P. Kourouthanassis and C. Bardaki). _Under preparation_.
-
-* Capability or certification? Design reputation and the geography of international design awards (with D. Dousios and N. Tzokas). _Under preparation_.
-
-* Beyond the Mean: Entropy Trajectories Strengthen Classical Informetric Detectors of Machine-Generated Text (with M. Poulos and E. Varthis). _Under preparation_.
-
-[See Full List](publications.md#working-papers-and-papers-under-review)
+[See Full List](working_papers.md)
 
 ## Recent and Forthcoming Publications
 
