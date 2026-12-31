@@ -14,79 +14,71 @@ _All publications grouped by year of publication_
 
 ## 2026
 
-**[46]** Detecting an indirect translation: a computational study of Solomos's Hymn to Liberty in English (1825) (with S. Alexaki). *Under review*.
+**[42]** Detecting an indirect translation: a computational study of Solomos's Hymn to Liberty in English (1825) (with S. Alexaki). *Under review*.
 
-**[45]** Bigger Ships, New Hubs? Concentration without Cumulative Advantage among the Principal Ports outside the United Kingdom, 1850 to 1902 (with S. Bozikis). *Under preparation*.
+**[41]** Bigger Ships, New Hubs? Concentration without Cumulative Advantage among the Principal Ports outside the United Kingdom, 1850 to 1902 (with S. Bozikis). *Under preparation*.
 
-**[44]** Firm heterogeneity and the credit constraints of Greek SMEs: an assessment using euro-area counterfactuals (with M. Chondrogiannis). *Under review*.
+**[40]** Firm heterogeneity and the credit constraints of Greek SMEs: an assessment using euro-area counterfactuals (with M. Chondrogiannis). *Under review*.
 
-**[43]** Functional but incomplete relief packages: A lexicographic allocation model under inventory and transportation scarcity (with P. Dimitriou, V. Karyotis and P. Kourouthanassis). *Under review*.
+**[39]** Functional but incomplete relief packages: A lexicographic allocation model under inventory and transportation scarcity (with P. Dimitriou, V. Karyotis and P. Kourouthanassis). *Under review*.
 
-**[42]** Stressing what matters? Founders' vocal emphasis, claim content and the questions of judges in venture pitches (with D. Dousios and N. Tzokas). *Under preparation*.
+**[38]** Stressing what matters? Founders' vocal emphasis, claim content and the questions of judges in venture pitches (with D. Dousios and N. Tzokas). *Under preparation*.
 
-**[41]** Fountzilas, E., Papadopoulou, K., <ins>Korfiatis, N.</ins>, Goussia, A., Christopoulou, A., Moirogiorgou, E., Tsoukalas, N., Petrakis, G., Gouedard, C., Zagouri, F., Stefanou, D., Kyriakou, F., Vorrias, E., Karageorgopoulou, S., Dimitrakopoulos, F., Vernadou, A., Murray, S., & Fountzilas, G. (2026). Detection of germline and somatic pathogenic variants in patients with de novo metastatic breast cancer (dnMBC) and assessment of their prognostic relevance: A Hellenic Cooperative Oncology Group (HeCOG) translational cohort study. *Clinical Cancer Research*, Vol. 32, No. 4_Supplement, pp. PS4-02-18. **(NCT05758948)** [DOI](https://doi.org/10.1158/1557-3265.SABCS25-PS4-02-18)
+**[37]** Fountzilas, E., Papadopoulou, K., <ins>Korfiatis, N.</ins>, Goussia, A., Christopoulou, A., Moirogiorgou, E., Tsoukalas, N., Petrakis, G., Gouedard, C., Zagouri, F., Stefanou, D., Kyriakou, F., Vorrias, E., Karageorgopoulou, S., Dimitrakopoulos, F., Vernadou, A., Murray, S., & Fountzilas, G. (2026). Detection of germline and somatic pathogenic variants in patients with de novo metastatic breast cancer (dnMBC) and assessment of their prognostic relevance: A Hellenic Cooperative Oncology Group (HeCOG) translational cohort study. *Clinical Cancer Research*, Vol. 32, No. 4_Supplement, pp. PS4-02-18. **(NCT05758948)** [DOI](https://doi.org/10.1158/1557-3265.SABCS25-PS4-02-18)
 
-**[40]** Fillers in polymer membranes for CO2 separation: a meta-analysis of open-access studies of mixed matrix membranes against their neat polymers (with P. Georgopanos). *Under preparation*.
+**[36]** Fillers in polymer membranes for CO2 separation: a meta-analysis of open-access studies of mixed matrix membranes against their neat polymers (with P. Georgopanos). *Under preparation*.
 
-**[39]** AI agents as mediators of the advisor and advisee relationship in academic advising: a scoping review and conceptual framework (with A. Panaretos). *Under preparation*.
+**[35]** AI agents as mediators of the advisor and advisee relationship in academic advising: a scoping review and conceptual framework (with A. Panaretos). *Under preparation*.
 
-**[38]** AI Concealment in Software Development (with A. Karatzas). *Under preparation*.
+**[34]** AI Concealment in Software Development (with A. Karatzas). *Under preparation*.
 
-**[37]** Who rates a new version? Rater selection and quality change in mobile app ratings (with D. Dousios and N. Tzokas). *Under preparation*.
+**[33]** Who rates a new version? Rater selection and quality change in mobile app ratings (with D. Dousios and N. Tzokas). *Under preparation*.
 
-**[36]** What's in the Box: Optimizing Box Assortments for E-Commerce Fulfillment (with P. Kourouthanassis and C. Bardaki). *Under preparation*.
+**[32]** What's in the Box: Optimizing Box Assortments for E-Commerce Fulfillment (with P. Kourouthanassis and C. Bardaki). *Under preparation*.
 
-**[35]** Capability or certification? Design reputation and the geography of international design awards (with D. Dousios and N. Tzokas). *Under preparation*.
+**[31]** Capability or certification? Design reputation and the geography of international design awards (with D. Dousios and N. Tzokas). *Under preparation*.
 
-**[34]** Mileage, battery use and residual value of used electric vehicles (with K. Chalvatzis, A. Korfiatis and M. Argyropoulou). *Under review*.
+**[30]** Mileage, battery use and residual value of used electric vehicles (with K. Chalvatzis, A. Korfiatis and M. Argyropoulou). *Under review*.
 
-**[33]** What Pairwise Tests Can and Cannot Reveal: Hodge Decomposition for Testing Programs and Leaderboards. *Under preparation*.
+**[29]** What Pairwise Tests Can and Cannot Reveal: Hodge Decomposition for Testing Programs and Leaderboards. *Under preparation*.
 
-**[32]** Minimum or maximum differentiation? Hotelling's principle and the content of online reviews (with D. Dousios and N. Tzokas). *Under preparation*.
+**[28]** Minimum or maximum differentiation? Hotelling's principle and the content of online reviews (with D. Dousios and N. Tzokas). *Under preparation*.
 
-**[31]** Η Ιόνιος Ακαδημία στις μαρτυρίες ξένων επισκεπτών της Κέρκυρας (1824-1864). *Under preparation*.
+**[27]** New Offices, Old Alliances: The Ionian Nobilities after the Fall of Venice, 1670 to 1920 (with S. Bozikis). *Under preparation*.
 
-**[30]** New Offices, Old Alliances: The Ionian Nobilities after the Fall of Venice, 1670 to 1920 (with S. Bozikis). *Under preparation*.
+**[26]** League design, market size and the predictability of football matches (with L. Symeonidis). *Under preparation*.
 
-**[29]** Δημογραφικές μεταβολές στην Κέρκυρα από την Ένωση ως σήμερα. Γεννήσεις, θάνατοι και μετακινήσεις. *Under preparation*.
+**[25]** Completeness of evidence in retrieval-augmented legal question answering: a benchmark on Greek legislation. *Under review*.
 
-**[28]** Ο Χριστόφορος Κοντόκαλης και το Κοντόκαλι της Κέρκυρας. Αρχειακά τεκμήρια, τοπωνύμιο και παράδοση. *Under preparation*.
+**[24]** Less is more? Evaluating prompt simplification in large language models (with A. Polentas). *Under preparation*.
 
-**[27]** League design, market size and the predictability of football matches (with L. Symeonidis). *Under preparation*.
+**[23]** Municipal Platforms in the Sustainable Sharing Economy: Designing On-Demand Mobility with Resident Drivers on a Tourist Island (with A. Korfiatis, P. Kourouthanassis and M. Argyropoulou). *Under review*.
 
-**[26]** Completeness of evidence in retrieval-augmented legal question answering: a benchmark on Greek legislation. *Under review*.
+**[22]** Seasons below the island: night-time light and the strength of tourism seasonality in Greek municipal units (with D. Dousios and N. Tzokas). *Under review*.
 
-**[25]** Less is more? Evaluating prompt simplification in large language models (with A. Polentas). *Under preparation*.
+**[21]** Why do users stay on unsupported operating systems? Software piracy and the end of security updates (with P. Kourouthanassis and K. Spanaki). *Under preparation*.
 
-**[24]** Municipal Platforms in the Sustainable Sharing Economy: Designing On-Demand Mobility with Resident Drivers on a Tourist Island (with A. Korfiatis, P. Kourouthanassis and M. Argyropoulou). *Under review*.
+**[20]** Sell first, fix later? Over-the-air updates and the launch quality of vehicles (with K. Chalvatzis). *Under preparation*.
 
-**[23]** Seasons below the island: night-time light and the strength of tourism seasonality in Greek municipal units (with D. Dousios and N. Tzokas). *Under review*.
+**[19]** Mandate or imitation? How new regulations enter the annual reports of US banks (with Y. Uymaz). *Under preparation*.
 
-**[22]** Why do users stay on unsupported operating systems? Software piracy and the end of security updates (with P. Kourouthanassis and K. Spanaki). *Under preparation*.
+**[18]** Expensive labor, cheap tokens? Factor prices, absorptive capacity and the diffusion of artificial intelligence (with S. Bozikis and P. Kourouthanassis). *Under review*.
 
-**[21]** Sell first, fix later? Over-the-air updates and the launch quality of vehicles (with K. Chalvatzis). *Under preparation*.
+**[17]** Rating what they can see: Observer reviews of toys for children who cannot report. *Under preparation*.
 
-**[20]** Mandate or imitation? How new regulations enter the annual reports of US banks (with Y. Uymaz). *Under preparation*.
+**[16]** Service-as-Software and the Programmatic Use of Generative AI: Which Tasks Reach Full Automation? (with P. Kourouthanassis). *Under preparation*.
 
-**[19]** Expensive labor, cheap tokens? Factor prices, absorptive capacity and the diffusion of artificial intelligence (with S. Bozikis and P. Kourouthanassis). *Under review*.
+**[15]** Who Checks the Agent? Formal and Informal Control When Work Is Delegated to AI Coding Agents (with P. Kourouthanassis). *Under preparation*.
 
-**[18]** Rating what they can see: Observer reviews of toys for children who cannot report. *Under preparation*.
+**[14]** Lakis, S., Tsolaki, E., <ins>Korfiatis, N.</ins>, Goussia, A., Kourea, H., Batistatou, A., Bobos, M., Papadopoulou, K., Charchanti, A., Bai, M., Tzaida, O., Petraki, K., Arapantoni, P., Koletsa, T., Pectasides, D., Koutras, A., Kalapanida, D., Dimitrakopoulos, F., Aravantinou-Fatorou, E., Spathas, N., Psyrri, A., Gogas, H., Zagouri, F., & Fountzilas, G. (2026). Clinico-pathological and genomic features of HER2-low early Breast Cancer (eBC). Results of retrospective analysis of seven adjuvant trials by the Hellenic Cooperative Oncology Group (HeCOG). *Clinical Cancer Research*, Vol. 32, No. 4_Supplement, pp. PS4-01-20. **(NCT07561346)** [DOI](https://doi.org/10.1158/1557-3265.SABCS25-PS4-01-20)
 
-**[17]** Service-as-Software and the Programmatic Use of Generative AI: Which Tasks Reach Full Automation? (with P. Kourouthanassis). *Under preparation*.
+**[13]** <ins>Korfiatis, N.</ins> (2026). grangersearch: An R Package for Exhaustive Granger Causality Testing with Tidyverse Integration. *arXiv Preprint*. R package version 0.1.0 [arXiv](https://arxiv.org/abs/2601.01604) | [GitHub](https://github.com/nkorf/grangersearch) | [CRAN](https://doi.org/10.32614/CRAN.package.grangersearch)
 
-**[16]** Who Checks the Agent? Formal and Informal Control When Work Is Delegated to AI Coding Agents (with P. Kourouthanassis). *Under preparation*.
+**[12]** <ins>Korfiatis, N.</ins>, Avlonitis, M., Kourouthanassis, P., Karyotis, V., Ghinis, S., Gjoni, V., & Gkinis, S. (2026). G3 Corfu Butterflies: A Small-Scale Benchmark for Long-Tailed Multi-Label Attribute Recognition. *Harvard Dataverse*. Version V1 [DOI](https://doi.org/10.7910/DVN/W6UMIR)
 
-**[15]** Lakis, S., Tsolaki, E., <ins>Korfiatis, N.</ins>, Goussia, A., Kourea, H., Batistatou, A., Bobos, M., Papadopoulou, K., Charchanti, A., Bai, M., Tzaida, O., Petraki, K., Arapantoni, P., Koletsa, T., Pectasides, D., Koutras, A., Kalapanida, D., Dimitrakopoulos, F., Aravantinou-Fatorou, E., Spathas, N., Psyrri, A., Gogas, H., Zagouri, F., & Fountzilas, G. (2026). Clinico-pathological and genomic features of HER2-low early Breast Cancer (eBC). Results of retrospective analysis of seven adjuvant trials by the Hellenic Cooperative Oncology Group (HeCOG). *Clinical Cancer Research*, Vol. 32, No. 4_Supplement, pp. PS4-01-20. **(NCT07561346)** [DOI](https://doi.org/10.1158/1557-3265.SABCS25-PS4-01-20)
+**[11]** Papadopoulou, K., Kourea, H., Goussia, A., <ins>Korfiatis, N.</ins>, Koletsa, T., Tzaida, O., Bobos, M., Batistatou, A., Koumarianou, A., Aravantinou-Fatorou, E., Pectasides, D., Christopoulou, A., Linardou, H., Fountzila, E., Pentheroudakis, G., Koutras, A., Psyrri, A., Gogas, H., & Fountzilas, G. (2026). Profiling of 1491 tumors from four HeCOG early breast cancer (eBC) studies using targeted DNA sequencing and central pathology review. *ESMO Open*, Vol. 11. [DOI](https://doi.org/10.1016/j.esmoop.2026.107057)
 
-**[14]** <ins>Korfiatis, N.</ins> (2026). grangersearch: An R Package for Exhaustive Granger Causality Testing with Tidyverse Integration. *arXiv Preprint*. R package version 0.1.0 [arXiv](https://arxiv.org/abs/2601.01604) | [GitHub](https://github.com/nkorf/grangersearch) | [CRAN](https://doi.org/10.32614/CRAN.package.grangersearch)
-
-**[13]** <ins>Korfiatis, N.</ins>, Avlonitis, M., Kourouthanassis, P., Karyotis, V., Ghinis, S., Gjoni, V., & Gkinis, S. (2026). G3 Corfu Butterflies: A Small-Scale Benchmark for Long-Tailed Multi-Label Attribute Recognition. *Harvard Dataverse*. Version V1 [DOI](https://doi.org/10.7910/DVN/W6UMIR)
-
-**[12]** Papadopoulou, K., Kourea, H., Goussia, A., <ins>Korfiatis, N.</ins>, Koletsa, T., Tzaida, O., Bobos, M., Batistatou, A., Koumarianou, A., Aravantinou-Fatorou, E., Pectasides, D., Christopoulou, A., Linardou, H., Fountzila, E., Pentheroudakis, G., Koutras, A., Psyrri, A., Gogas, H., & Fountzilas, G. (2026). Profiling of 1491 tumors from four HeCOG early breast cancer (eBC) studies using targeted DNA sequencing and central pathology review. *ESMO Open*, Vol. 11. [DOI](https://doi.org/10.1016/j.esmoop.2026.107057)
-
-**[11]** Entropy Trajectories as an Informetric Signature of Human- and Machine-Generated Text (with E. Varthis and M. Poulos). *Under review*.
-
-**[10]** Η Βιβλιοθήκη της Βρετανικής Φρουράς της Κέρκυρας και τα βιβλία της στο Χάλιφαξ της Νέας Σκωτίας (with M. Poulos). *Under preparation*.
+**[10]** Entropy Trajectories as an Informetric Signature of Human- and Machine-Generated Text (with E. Varthis and M. Poulos). *Under review*.
 
 **[9]** Razis, E., Papadopoulou, K., <ins>Korfiatis, N.</ins>, Christodoulou, C., Kourea, H., Goussia, A., Tzaida, O., Batistatou, A., Mamilos, A., Markopoulos, C., Venizelos, V., Xepapadakis, G., Skarlos, P., Pentheroudakis, G., Pectasides, D., Koutras, A., Christopoulou, A., Psyrri, A., Gogas, H., Zagouri, F., & Fountzilas, G. (2026). Brain as a site of first recurrence after adjuvant therapy for early breast cancer: Mining the Hellenic Cooperative Oncology Group database. The BRACE study. *Breast Cancer Research and Treatment*, Vol. 220, No. 1, pp. 24. [DOI](https://doi.org/10.1007/s10549-026-08085-2)
 
