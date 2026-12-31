@@ -62,7 +62,7 @@ _All publications grouped by year of publication_
 
 **[20]** Mandate or imitation? How new regulations enter the annual reports of US banks (with Y. Uymaz). *Under preparation*.
 
-**[19]** Expensive labor, cheap tokens? Factor prices, absorptive capacity and the diffusion of artificial intelligence (with S. Bozikis and P. Kourouthanassis). *Under preparation*.
+**[19]** Expensive labor, cheap tokens? Factor prices, absorptive capacity and the diffusion of artificial intelligence (with S. Bozikis and P. Kourouthanassis). *Under review*.
 
 **[18]** Rating what they can see: Observer reviews of toys for children who cannot report. *Under preparation*.
 
