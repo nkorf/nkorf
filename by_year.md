@@ -32,17 +32,17 @@ _All publications grouped by year of publication_
 
 **[36]** AI Concealment in Software Development (with A. Karatzas). *Under preparation*.
 
-**[35]** Who rates a new version? Rater selection and quality change in mobile app ratings (with D. Dousios and N. Tzokas). *Under preparation*.
+**[35]** Written by the Guest or by the Machine? Generative AI and the Text of Online Reviews (with K. Spanaki and P. Kourouthanassis). *Under preparation*.
 
-**[34]** What's in the Box: Optimizing Box Assortments for E-Commerce Fulfillment (with P. Kourouthanassis and C. Bardaki). *Under preparation*.
+**[34]** Who rates a new version? Rater selection and quality change in mobile app ratings (with D. Dousios and N. Tzokas). *Under preparation*.
 
-**[33]** Capability or certification? Design reputation and the geography of international design awards (with D. Dousios and N. Tzokas). *Under preparation*.
+**[33]** What's in the Box: Optimizing Box Assortments for E-Commerce Fulfillment (with P. Kourouthanassis and C. Bardaki). *Under preparation*.
 
-**[32]** Mileage, battery use and residual value of used electric vehicles (with K. Chalvatzis, A. Korfiatis and M. Argyropoulou). *Under review*.
+**[32]** Capability or certification? Design reputation and the geography of international design awards (with D. Dousios and N. Tzokas). *Under preparation*.
 
-**[31]** What Pairwise Tests Can and Cannot Reveal: Hodge Decomposition for Testing Programs and Leaderboards. *Under preparation*.
+**[31]** Mileage, battery use and residual value of used electric vehicles (with K. Chalvatzis, A. Korfiatis and M. Argyropoulou). *Under review*.
 
-**[30]** Minimum or maximum differentiation? Hotelling's principle and the content of online reviews (with D. Dousios and N. Tzokas). *Under preparation*.
+**[30]** What Pairwise Tests Can and Cannot Reveal: Hodge Decomposition for Testing Programs and Leaderboards. *Under preparation*.
 
 **[29]** New Offices, Old Alliances: The Ionian Nobilities after the Fall of Venice, 1670 to 1920 (with S. Bozikis). *Under preparation*.
 
