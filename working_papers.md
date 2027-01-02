@@ -32,6 +32,8 @@
 
 ## Under Preparation
 
+**[32]** HodgeRank inside the Database: Rankings and Their Inconsistency from Interaction Logs (with A. Panaretos). *Under preparation*.
+
 **[20]** Bigger Ships, New Hubs? Concentration without Cumulative Advantage among the Principal Ports outside the United Kingdom, 1850 to 1902 (with S. Bozikis). *Under preparation*.
 
 **[19]** Stressing what matters? Founders' vocal emphasis, claim content and the questions of judges in venture pitches (with D. Dousios and N. Tzokas). *Under preparation*.

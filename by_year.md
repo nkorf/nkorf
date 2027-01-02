@@ -8,6 +8,8 @@ _All publications grouped by year of publication_
 
 ## 2027
 
+**[2]** HodgeRank inside the Database: Rankings and Their Inconsistency from Interaction Logs (with A. Panaretos). *Under preparation*.
+
 **[1]** Goussia, A., Dimitrakopoulos, F., Kourea, H., <ins>Korfiatis, N.</ins>, Koletsa, T., Batistatou, A., Papadopoulou, K., Bobos, M., Charchanti, A., Tzaida, O., Petraki, K., Pervana, S., Magkou, C., Papoudou-Bai, A., Tsolaki, E., Chrisafi, S., Karanikiotis, C., Razis, E., Koumarianou, A., Bombolaki, I., Bafaloukos, D., Kosmidis, P., Samantas, E., Aravantinos, G., Christopoulou, A., Fountzilas, E., Christodoulou, C., Tryfonopoulos, D., Lalla, E., Linardou, H., Koutras, A., Pectasides, D., Psyrri, A., Gogas, H., Pentheroudakis, G., Zagouri, F., & Fountzilas, G. (2027). Clinical significance of tumor infiltrating lymphocytes and CD8+ T-cells in patients with early-stage breast cancer: Pooled-analysis of individual data from 3,648 patients treated with dose-dense adjuvant chemotherapy. A Hellenic Cooperative Oncology Group Study. *Cancer Treatment and Research Communications*, Vol. 50, pp. 101575. **(NCT07545434)** [DOI](https://doi.org/10.1016/j.ctarc.2026.101575)
 
 ---
