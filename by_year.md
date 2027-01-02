@@ -56,7 +56,7 @@ _All publications grouped by year of publication_
 
 **[24]** Seasons below the island: night-time light and the strength of tourism seasonality in Greek municipal units (with D. Dousios and N. Tzokas). *Under review*.
 
-**[23]** Why do users stay on unsupported operating systems? Software piracy and the end of security updates (with P. Kourouthanassis and K. Spanaki). *Under preparation*.
+**[23]** Why do users stay on unsupported operating systems? Software piracy and the end of security updates (with P. Kourouthanassis and K. Spanaki). *Under review*.
 
 **[22]** Sell first, fix later? Over-the-air updates and the launch quality of vehicles (with K. Chalvatzis). *Under preparation*.
 

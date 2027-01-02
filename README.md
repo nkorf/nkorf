@@ -67,6 +67,8 @@ ClinicalTrials.gov Identifier: **[NCT07521397](https://clinicaltrials.gov/study/
 
 * Seasons below the island: night-time light and the strength of tourism seasonality in Greek municipal units (with D. Dousios and N. Tzokas). _Under review_.
 
+* Why do users stay on unsupported operating systems? Software piracy and the end of security updates (with P. Kourouthanassis and K. Spanaki). _Under review_.
+
 * Expensive labor, cheap tokens? Factor prices, absorptive capacity and the diffusion of artificial intelligence (with S. Bozikis and P. Kourouthanassis). _Under review_.
 
 * Entropy Trajectories as an Informetric Signature of Human- and Machine-Generated Text (with E. Varthis and M. Poulos). _Under review_.
